@@ -1,2 +1,24 @@
 # TW--O.o
 software development intership
+
+## 软件开发实习 · Qt Widgets 第一阶段
+
+用 Qt Creator 打开根目录的 `CMakeLists.txt`，选择桌面 Qt 6 套件并配置项目。在左下角选择运行目标后按 **Ctrl+R**。
+
+| 作业 | 运行目标 | 练习内容 |
+| --- | --- | --- |
+| [点墨 · 涂鸦板](sketch/) | `Sketch` | 鼠标事件、自绘、信号槽、图片读写 |
+
+### 命令行构建
+
+需要 C++17、Qt 6.2 及以上版本（Widgets、Test 和 SVG 图标插件）、CMake 和 Ninja。以下以 Ubuntu 上安装到个人目录的 Qt 6.12.1 为例。
+
+```bash
+export PATH="$HOME/Qt/Tools/CMake/bin:$HOME/Qt/Tools/Ninja:$PATH"
+cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH="$HOME/Qt/6.12.1/gcc_64"
+cmake --build build --parallel 4
+ctest --test-dir build --output-on-failure
+./build/Sketch
+```
+
+只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
