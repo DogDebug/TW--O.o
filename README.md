@@ -1,5 +1,5 @@
 # TW--O.o
-software development intership
+software development internship
 
 ## 软件开发实习 · Qt Widgets 第一阶段
 
@@ -8,6 +8,11 @@ software development intership
 | 作业 | 运行目标 | 练习内容 |
 | --- | --- | --- |
 | [点墨 · 涂鸦板](sketch/) | `Sketch` | 鼠标事件、自绘、信号槽、图片读写 |
+| [星轨 · 记忆翻牌](memory/) | `StarPairs` | 状态管理、定时器、翻牌动画、分档纪录 |
+
+![点墨运行截图](docs/sketch.png)
+
+![星轨运行截图](docs/memory.png)
 
 ### 命令行构建
 
@@ -19,6 +24,7 @@ cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH="$HOME/Qt/6.12.1/gcc_64"
 cmake --build build --parallel 4
 ctest --test-dir build --output-on-failure
 ./build/Sketch
+./build/StarPairs
 ```
 
 只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
