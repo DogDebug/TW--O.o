@@ -1,9 +1,11 @@
 # TW--O.o
 software development internship
 
-## 软件开发实习 · Qt Widgets 第一阶段
+## 软件开发实习 · Qt Widgets
 
 用 Qt Creator 打开根目录的 `CMakeLists.txt`，选择桌面 Qt 6 套件并配置项目。在左下角选择运行目标后按 **Ctrl+R**。
+
+### 第一阶段 · 事件与自绘
 
 | 作业 | 运行目标 | 练习内容 |
 | --- | --- | --- |
@@ -14,9 +16,17 @@ software development internship
 
 ![星轨运行截图](docs/memory.png)
 
+### 第二阶段 · Model/View、文件与网络
+
+| 作业 | 运行目标 | 练习内容 |
+| --- | --- | --- |
+| [晴窗 · 城市天气](weather/) | `Skyline` | 异步网络、收藏筛选、JSON 缓存、自绘天气卡片 |
+
+![晴窗运行截图](docs/weather.png)
+
 ### 命令行构建
 
-需要 C++17、Qt 6.2 及以上版本（Widgets、Test 和 SVG 图标插件）、CMake 和 Ninja。以下以 Ubuntu 上安装到个人目录的 Qt 6.12.1 为例。
+需要 C++17、Qt 6.2 及以上版本（Widgets、Network、Test 和 SVG 图标插件）、CMake 和 Ninja。以下以 Ubuntu 上安装到个人目录的 Qt 6.12.1 为例。
 
 ```bash
 export PATH="$HOME/Qt/Tools/CMake/bin:$HOME/Qt/Tools/Ninja:$PATH"
@@ -25,6 +35,7 @@ cmake --build build --parallel 4
 ctest --test-dir build --output-on-failure
 ./build/Sketch
 ./build/StarPairs
+./build/Skyline
 ```
 
 只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
