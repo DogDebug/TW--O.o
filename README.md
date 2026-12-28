@@ -21,8 +21,11 @@ software development internship
 | 作业 | 运行目标 | 练习内容 |
 | --- | --- | --- |
 | [晴窗 · 城市天气](weather/) | `Skyline` | 异步网络、收藏筛选、JSON 缓存、自绘天气卡片 |
+| [拾页 · Markdown 笔记](notes/) | `InkNotes` | 笔记搜索、语法高亮、预览、自动保存、JSON 导入导出 |
 
 ![晴窗运行截图](docs/weather.png)
+
+![拾页运行截图](docs/notes.png)
 
 ### 命令行构建
 
@@ -36,6 +39,7 @@ ctest --test-dir build --output-on-failure
 ./build/Sketch
 ./build/StarPairs
 ./build/Skyline
+./build/InkNotes
 ```
 
 只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
