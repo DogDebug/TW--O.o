@@ -27,9 +27,17 @@ software development internship
 
 ![拾页运行截图](docs/notes.png)
 
+### 第三阶段 · 多线程与 CMake
+
+| 作业 | 运行目标 | 练习内容 |
+| --- | --- | --- |
+| [分形渲染器](fractal/) | `Fractal` | 后台渲染、滚轮缩放、拖动与换色 |
+
+![分形渲染器](docs/fractal.png)
+
 ### 命令行构建
 
-需要 C++17、Qt 6.2 及以上版本（Widgets、Network、Test 和 SVG 图标插件）、CMake 和 Ninja。以下以 Ubuntu 上安装到个人目录的 Qt 6.12.1 为例。
+需要 C++17、Qt 6.2 及以上版本（Widgets、Network、Concurrent、Test 和 SVG 图标插件）、CMake 和 Ninja。以下以 Ubuntu 上安装到个人目录的 Qt 6.12.1 为例。
 
 ```bash
 export PATH="$HOME/Qt/Tools/CMake/bin:$HOME/Qt/Tools/Ninja:$PATH"
@@ -40,6 +48,7 @@ ctest --test-dir build --output-on-failure
 ./build/StarPairs
 ./build/Skyline
 ./build/InkNotes
+./build/Fractal
 ```
 
 只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
