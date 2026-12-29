@@ -32,8 +32,10 @@ software development internship
 | 作业 | 运行目标 | 练习内容 |
 | --- | --- | --- |
 | [分形渲染器](fractal/) | `Fractal` | 后台渲染、滚轮缩放、拖动与换色 |
+| [文件搜索器](finder/) | `FileFinder` | 后台递归扫描、批量更新表格、取消搜索 |
 
 ![分形渲染器](docs/fractal.png)
+![文件搜索器](docs/finder.png)
 
 ### 命令行构建
 
@@ -49,6 +51,7 @@ ctest --test-dir build --output-on-failure
 ./build/Skyline
 ./build/InkNotes
 ./build/Fractal
+./build/FileFinder
 ```
 
 只编译应用时可以在配置命令末尾加 `-DBUILD_TESTING=OFF`。测试使用 Qt 的离屏平台，不需要桌面会话。
